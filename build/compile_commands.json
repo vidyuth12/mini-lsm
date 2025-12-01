@@ -1,0 +1,152 @@
+[
+{
+  "directory": "/Users/vidyuthsridhar/mini-lsm/build",
+  "command": "/usr/bin/c++  -I/Users/vidyuthsridhar/mini-lsm/include -std=gnu++17 -arch arm64 -o CMakeFiles/mini-lsm.dir/src/compactor.cpp.o -c /Users/vidyuthsridhar/mini-lsm/src/compactor.cpp",
+  "file": "/Users/vidyuthsridhar/mini-lsm/src/compactor.cpp",
+  "output": "CMakeFiles/mini-lsm.dir/src/compactor.cpp.o"
+},
+{
+  "directory": "/Users/vidyuthsridhar/mini-lsm/build",
+  "command": "/usr/bin/c++  -I/Users/vidyuthsridhar/mini-lsm/include -std=gnu++17 -arch arm64 -o CMakeFiles/mini-lsm.dir/src/iterator.cpp.o -c /Users/vidyuthsridhar/mini-lsm/src/iterator.cpp",
+  "file": "/Users/vidyuthsridhar/mini-lsm/src/iterator.cpp",
+  "output": "CMakeFiles/mini-lsm.dir/src/iterator.cpp.o"
+},
+{
+  "directory": "/Users/vidyuthsridhar/mini-lsm/build",
+  "command": "/usr/bin/c++  -I/Users/vidyuthsridhar/mini-lsm/include -std=gnu++17 -arch arm64 -o CMakeFiles/mini-lsm.dir/src/kvstore.cpp.o -c /Users/vidyuthsridhar/mini-lsm/src/kvstore.cpp",
+  "file": "/Users/vidyuthsridhar/mini-lsm/src/kvstore.cpp",
+  "output": "CMakeFiles/mini-lsm.dir/src/kvstore.cpp.o"
+},
+{
+  "directory": "/Users/vidyuthsridhar/mini-lsm/build",
+  "command": "/usr/bin/c++  -I/Users/vidyuthsridhar/mini-lsm/include -std=gnu++17 -arch arm64 -o CMakeFiles/mini-lsm.dir/src/main.cpp.o -c /Users/vidyuthsridhar/mini-lsm/src/main.cpp",
+  "file": "/Users/vidyuthsridhar/mini-lsm/src/main.cpp",
+  "output": "CMakeFiles/mini-lsm.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/vidyuthsridhar/mini-lsm/build",
+  "command": "/usr/bin/c++  -I/Users/vidyuthsridhar/mini-lsm/include -std=gnu++17 -arch arm64 -o CMakeFiles/mini-lsm.dir/src/memtable.cpp.o -c /Users/vidyuthsridhar/mini-lsm/src/memtable.cpp",
+  "file": "/Users/vidyuthsridhar/mini-lsm/src/memtable.cpp",
+  "output": "CMakeFiles/mini-lsm.dir/src/memtable.cpp.o"
+},
+{
+  "directory": "/Users/vidyuthsridhar/mini-lsm/build",
+  "command": "/usr/bin/c++  -I/Users/vidyuthsridhar/mini-lsm/include -std=gnu++17 -arch arm64 -o CMakeFiles/mini-lsm.dir/src/metrics.cpp.o -c /Users/vidyuthsridhar/mini-lsm/src/metrics.cpp",
+  "file": "/Users/vidyuthsridhar/mini-lsm/src/metrics.cpp",
+  "output": "CMakeFiles/mini-lsm.dir/src/metrics.cpp.o"
+},
+{
+  "directory": "/Users/vidyuthsridhar/mini-lsm/build",
+  "command": "/usr/bin/c++  -I/Users/vidyuthsridhar/mini-lsm/include -std=gnu++17 -arch arm64 -o CMakeFiles/mini-lsm.dir/src/sstable_reader.cpp.o -c /Users/vidyuthsridhar/mini-lsm/src/sstable_reader.cpp",
+  "file": "/Users/vidyuthsridhar/mini-lsm/src/sstable_reader.cpp",
+  "output": "CMakeFiles/mini-lsm.dir/src/sstable_reader.cpp.o"
+},
+{
+  "directory": "/Users/vidyuthsridhar/mini-lsm/build",
+  "command": "/usr/bin/c++  -I/Users/vidyuthsridhar/mini-lsm/include -std=gnu++17 -arch arm64 -o CMakeFiles/mini-lsm.dir/src/sstable_writer.cpp.o -c /Users/vidyuthsridhar/mini-lsm/src/sstable_writer.cpp",
+  "file": "/Users/vidyuthsridhar/mini-lsm/src/sstable_writer.cpp",
+  "output": "CMakeFiles/mini-lsm.dir/src/sstable_writer.cpp.o"
+},
+{
+  "directory": "/Users/vidyuthsridhar/mini-lsm/build",
+  "command": "/usr/bin/c++  -I/Users/vidyuthsridhar/mini-lsm/include -std=gnu++17 -arch arm64 -o CMakeFiles/mini-lsm.dir/src/utils.cpp.o -c /Users/vidyuthsridhar/mini-lsm/src/utils.cpp",
+  "file": "/Users/vidyuthsridhar/mini-lsm/src/utils.cpp",
+  "output": "CMakeFiles/mini-lsm.dir/src/utils.cpp.o"
+},
+{
+  "directory": "/Users/vidyuthsridhar/mini-lsm/build",
+  "command": "/usr/bin/c++  -I/Users/vidyuthsridhar/mini-lsm/include -std=gnu++17 -arch arm64 -o CMakeFiles/mini-lsm.dir/src/wal.cpp.o -c /Users/vidyuthsridhar/mini-lsm/src/wal.cpp",
+  "file": "/Users/vidyuthsridhar/mini-lsm/src/wal.cpp",
+  "output": "CMakeFiles/mini-lsm.dir/src/wal.cpp.o"
+},
+{
+  "directory": "/Users/vidyuthsridhar/mini-lsm/build",
+  "command": "/usr/bin/c++  -I/Users/vidyuthsridhar/mini-lsm/include -std=gnu++17 -arch arm64 -o CMakeFiles/mini-lsm-lib.dir/src/kvstore.cpp.o -c /Users/vidyuthsridhar/mini-lsm/src/kvstore.cpp",
+  "file": "/Users/vidyuthsridhar/mini-lsm/src/kvstore.cpp",
+  "output": "CMakeFiles/mini-lsm-lib.dir/src/kvstore.cpp.o"
+},
+{
+  "directory": "/Users/vidyuthsridhar/mini-lsm/build",
+  "command": "/usr/bin/c++  -I/Users/vidyuthsridhar/mini-lsm/include -std=gnu++17 -arch arm64 -o CMakeFiles/mini-lsm-lib.dir/src/wal.cpp.o -c /Users/vidyuthsridhar/mini-lsm/src/wal.cpp",
+  "file": "/Users/vidyuthsridhar/mini-lsm/src/wal.cpp",
+  "output": "CMakeFiles/mini-lsm-lib.dir/src/wal.cpp.o"
+},
+{
+  "directory": "/Users/vidyuthsridhar/mini-lsm/build",
+  "command": "/usr/bin/c++  -I/Users/vidyuthsridhar/mini-lsm/include -std=gnu++17 -arch arm64 -o CMakeFiles/mini-lsm-lib.dir/src/sstable_writer.cpp.o -c /Users/vidyuthsridhar/mini-lsm/src/sstable_writer.cpp",
+  "file": "/Users/vidyuthsridhar/mini-lsm/src/sstable_writer.cpp",
+  "output": "CMakeFiles/mini-lsm-lib.dir/src/sstable_writer.cpp.o"
+},
+{
+  "directory": "/Users/vidyuthsridhar/mini-lsm/build",
+  "command": "/usr/bin/c++  -I/Users/vidyuthsridhar/mini-lsm/include -std=gnu++17 -arch arm64 -o CMakeFiles/mini-lsm-lib.dir/src/sstable_reader.cpp.o -c /Users/vidyuthsridhar/mini-lsm/src/sstable_reader.cpp",
+  "file": "/Users/vidyuthsridhar/mini-lsm/src/sstable_reader.cpp",
+  "output": "CMakeFiles/mini-lsm-lib.dir/src/sstable_reader.cpp.o"
+},
+{
+  "directory": "/Users/vidyuthsridhar/mini-lsm/build",
+  "command": "/usr/bin/c++  -I/Users/vidyuthsridhar/mini-lsm/include -std=gnu++17 -arch arm64 -o CMakeFiles/mini-lsm-lib.dir/src/compactor.cpp.o -c /Users/vidyuthsridhar/mini-lsm/src/compactor.cpp",
+  "file": "/Users/vidyuthsridhar/mini-lsm/src/compactor.cpp",
+  "output": "CMakeFiles/mini-lsm-lib.dir/src/compactor.cpp.o"
+},
+{
+  "directory": "/Users/vidyuthsridhar/mini-lsm/build",
+  "command": "/usr/bin/c++  -I/Users/vidyuthsridhar/mini-lsm/include -std=gnu++17 -arch arm64 -o CMakeFiles/mini-lsm-lib.dir/src/iterator.cpp.o -c /Users/vidyuthsridhar/mini-lsm/src/iterator.cpp",
+  "file": "/Users/vidyuthsridhar/mini-lsm/src/iterator.cpp",
+  "output": "CMakeFiles/mini-lsm-lib.dir/src/iterator.cpp.o"
+},
+{
+  "directory": "/Users/vidyuthsridhar/mini-lsm/build",
+  "command": "/usr/bin/c++  -I/Users/vidyuthsridhar/mini-lsm/include -std=gnu++17 -arch arm64 -o CMakeFiles/mini-lsm-lib.dir/src/metrics.cpp.o -c /Users/vidyuthsridhar/mini-lsm/src/metrics.cpp",
+  "file": "/Users/vidyuthsridhar/mini-lsm/src/metrics.cpp",
+  "output": "CMakeFiles/mini-lsm-lib.dir/src/metrics.cpp.o"
+},
+{
+  "directory": "/Users/vidyuthsridhar/mini-lsm/build",
+  "command": "/usr/bin/c++  -I/Users/vidyuthsridhar/mini-lsm/include -std=gnu++17 -arch arm64 -o CMakeFiles/mini-lsm-cli.dir/tools/cli.cpp.o -c /Users/vidyuthsridhar/mini-lsm/tools/cli.cpp",
+  "file": "/Users/vidyuthsridhar/mini-lsm/tools/cli.cpp",
+  "output": "CMakeFiles/mini-lsm-cli.dir/tools/cli.cpp.o"
+},
+{
+  "directory": "/Users/vidyuthsridhar/mini-lsm/build",
+  "command": "/usr/bin/c++  -I/Users/vidyuthsridhar/mini-lsm/include -std=gnu++17 -arch arm64 -o CMakeFiles/mini-lsm-benchmark.dir/tools/benchmark.cpp.o -c /Users/vidyuthsridhar/mini-lsm/tools/benchmark.cpp",
+  "file": "/Users/vidyuthsridhar/mini-lsm/tools/benchmark.cpp",
+  "output": "CMakeFiles/mini-lsm-benchmark.dir/tools/benchmark.cpp.o"
+},
+{
+  "directory": "/Users/vidyuthsridhar/mini-lsm/build/tests",
+  "command": "/usr/bin/c++  -I/Users/vidyuthsridhar/mini-lsm/include -std=gnu++17 -arch arm64 -o CMakeFiles/test_kvstore.dir/test_kvstore.cpp.o -c /Users/vidyuthsridhar/mini-lsm/tests/test_kvstore.cpp",
+  "file": "/Users/vidyuthsridhar/mini-lsm/tests/test_kvstore.cpp",
+  "output": "tests/CMakeFiles/test_kvstore.dir/test_kvstore.cpp.o"
+},
+{
+  "directory": "/Users/vidyuthsridhar/mini-lsm/build/tests",
+  "command": "/usr/bin/c++  -I/Users/vidyuthsridhar/mini-lsm/include -std=gnu++17 -arch arm64 -o CMakeFiles/test_wal.dir/test_wal.cpp.o -c /Users/vidyuthsridhar/mini-lsm/tests/test_wal.cpp",
+  "file": "/Users/vidyuthsridhar/mini-lsm/tests/test_wal.cpp",
+  "output": "tests/CMakeFiles/test_wal.dir/test_wal.cpp.o"
+},
+{
+  "directory": "/Users/vidyuthsridhar/mini-lsm/build/tests",
+  "command": "/usr/bin/c++  -I/Users/vidyuthsridhar/mini-lsm/include -std=gnu++17 -arch arm64 -o CMakeFiles/test_sstable.dir/test_sstable.cpp.o -c /Users/vidyuthsridhar/mini-lsm/tests/test_sstable.cpp",
+  "file": "/Users/vidyuthsridhar/mini-lsm/tests/test_sstable.cpp",
+  "output": "tests/CMakeFiles/test_sstable.dir/test_sstable.cpp.o"
+},
+{
+  "directory": "/Users/vidyuthsridhar/mini-lsm/build/tests",
+  "command": "/usr/bin/c++  -I/Users/vidyuthsridhar/mini-lsm/include -std=gnu++17 -arch arm64 -o CMakeFiles/test_milestone3.dir/test_milestone3.cpp.o -c /Users/vidyuthsridhar/mini-lsm/tests/test_milestone3.cpp",
+  "file": "/Users/vidyuthsridhar/mini-lsm/tests/test_milestone3.cpp",
+  "output": "tests/CMakeFiles/test_milestone3.dir/test_milestone3.cpp.o"
+},
+{
+  "directory": "/Users/vidyuthsridhar/mini-lsm/build/tests",
+  "command": "/usr/bin/c++  -I/Users/vidyuthsridhar/mini-lsm/include -std=gnu++17 -arch arm64 -o CMakeFiles/test_compaction.dir/test_compaction.cpp.o -c /Users/vidyuthsridhar/mini-lsm/tests/test_compaction.cpp",
+  "file": "/Users/vidyuthsridhar/mini-lsm/tests/test_compaction.cpp",
+  "output": "tests/CMakeFiles/test_compaction.dir/test_compaction.cpp.o"
+},
+{
+  "directory": "/Users/vidyuthsridhar/mini-lsm/build/tests",
+  "command": "/usr/bin/c++  -I/Users/vidyuthsridhar/mini-lsm/include -std=gnu++17 -arch arm64 -o CMakeFiles/test_iterator.dir/test_iterator.cpp.o -c /Users/vidyuthsridhar/mini-lsm/tests/test_iterator.cpp",
+  "file": "/Users/vidyuthsridhar/mini-lsm/tests/test_iterator.cpp",
+  "output": "tests/CMakeFiles/test_iterator.dir/test_iterator.cpp.o"
+}
+]

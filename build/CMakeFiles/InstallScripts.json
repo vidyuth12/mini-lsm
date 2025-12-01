@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/vidyuthsridhar/mini-lsm/build/cmake_install.cmake",
+		"/Users/vidyuthsridhar/mini-lsm/build/tests/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

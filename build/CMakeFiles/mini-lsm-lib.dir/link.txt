@@ -1,0 +1,2 @@
+/usr/bin/ar qc libmini-lsm-lib.a "CMakeFiles/mini-lsm-lib.dir/src/kvstore.cpp.o" "CMakeFiles/mini-lsm-lib.dir/src/wal.cpp.o" "CMakeFiles/mini-lsm-lib.dir/src/sstable_writer.cpp.o" "CMakeFiles/mini-lsm-lib.dir/src/sstable_reader.cpp.o" "CMakeFiles/mini-lsm-lib.dir/src/compactor.cpp.o" "CMakeFiles/mini-lsm-lib.dir/src/iterator.cpp.o" "CMakeFiles/mini-lsm-lib.dir/src/metrics.cpp.o"
+/usr/bin/ranlib libmini-lsm-lib.a
